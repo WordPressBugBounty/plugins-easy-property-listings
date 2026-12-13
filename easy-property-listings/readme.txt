@@ -6,8 +6,8 @@ Donate link: https://easypropertylistings.com.au/support-the-site/
 Tags: real estate, property, listings, rental, reports
 Requires PHP: 7.4
 Requires at least: 6.0
-Tested up to: 7.1
-Stable Tag: 3.6.1
+Tested up to: 7.2
+Stable Tag: 3.6.2
 License: GPLv2 or later
 
 Fast. Flexible. Forward-thinking solution for real estate agents using WordPress. Built for scale, listing management and works with any theme.
@@ -440,6 +440,9 @@ Please report security issues privately by email to support@easypropertylistings
 Discover [What's New](https://easypropertylistings.com.au/whats-new/?utm_source=readme&utm_medium=whats_new_tab&utm_content=new&utm_campaign=epl_whats_new) with [Easy Property Listings](https://easypropertylistings.com.au/?utm_source=readme&utm_medium=whats_new_tab&utm_content=home&utm_campaign=link_home). The [change log](https://easypropertylistings.com.au/change-log/?utm_source=readme&utm_medium=change_log_tab&utm_content=changes&utm_campaign=epl_change_log) can now be found [here at Easy Property Listings](https://easypropertylistings.com.au/change-log/?utm_source=readme&utm_medium=change_log_tab&utm_content=changes&utm_campaign=epl_change_log).
 
 == Upgrade Notice ==
+
+= 3.6.2 =
+Fixes Google maps that could stay blank on single listings, adding Media Library images in the listing image boxes, and open car spaces missing from the parking count.
 
 = 3.6.1 =
 Under offer listings show only the Under Offer label again, as before 3.6, because NSW paused its new price advertising rules. Updating switches the setting back to hide once, even if it was on in 3.6. To show the price, see Settings > Labels > Under Offer Price Display.
